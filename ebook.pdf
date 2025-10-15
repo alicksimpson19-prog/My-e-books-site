@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>The Legend of the Holy Warrior — Alick Simpamba</title>
+  <style>
+    :root{--bg:#0f0f12;--card:#111217;--accent:#d9a94a;--muted:#cfcfcf}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;color:var(--muted);background:linear-gradient(180deg,#0b1220 0%, #0f0f12 100%);}
+    .wrap{min-height:100%;display:flex;align-items:center;justify-content:center;padding:36px;}
+    .card{width:100%;max-width:900px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.02));border-radius:12px;box-shadow:0 10px 30px rgba(2,6,23,0.7);overflow:hidden;display:grid;grid-template-columns: 380px 1fr;}
+    .left{background:linear-gradient(180deg, rgba(0,0,0,0.05), rgba(0,0,0,0.03));padding:24px;display:flex;flex-direction:column;align-items:center;gap:18px}
+    .cover{width:100%;height:auto;border-radius:8px;box-shadow:0 6px 20px rgba(0,0,0,0.6);}
+    h1{margin:0;font-size:20px;color:var(--accent);letter-spacing:0.06em;text-align:center;font-weight:700}
+    .author{font-size:14px;color:#d9d9d9;margin-top:4px}
+    .actions{display:flex;gap:12px;margin-top:12px}
+    .btn{background:transparent;border:2px solid var(--accent);color:var(--accent);padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:600}
+    .btn.secondary{border-color:rgba(255,255,255,0.08);color:#eee}
+    .right{padding:22px;display:flex;flex-direction:column;gap:16px}
+    .desc{font-size:15px;line-height:1.45;color:#e6e6e6}
+    .viewer{flex:1;background:#000;border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+    iframe{width:100%;height:100%;border:0}
+    .meta{display:flex;gap:12px;align-items:center;font-size:13px;color: #cfcfcf}
+    footer{padding:12px 22px;text-align:center;font-size:12px;color:#bdbdbd;background:linear-gradient(180deg, transparent, rgba(255,255,255,0.01))}
+    @media (max-width:860px){
+      .card{grid-template-columns:1fr;max-width:640px}
+      .left{order:2;flex-direction:row;padding:16px;align-items:center}
+      .right{order:1;padding:16px}
+      .cover{width:120px;height:auto}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card" role="main">
+      <div class="left" aria-hidden="false">
+        <img class="cover" src="cover.jpg" alt="The Legend of the Holy Warrior — cover">
+        <h1>THE LEGEND OF THE HOLY WARRIOR</h1>
+        <div class="author">By Alick Simpamba</div>
+        <div class="actions">
+          <a class="btn" href="ebook.pdf" download>Download PDF</a>
+          <a class="btn secondary" href="#reader">Read in browser</a>
+        </div>
+        <div style="font-size:12px;color:#9b9b9b;margin-top:8px">File: <strong>ebook.pdf</strong></div>
+      </div>
+      <div class="right">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <div class="meta"><strong>Title:</strong>&nbsp;The Legend of the Holy Warrior</div>
+          <div class="meta"><strong>Format:</strong>&nbsp;PDF • <strong>Pages:</strong>&nbsp;—</div>
+        </div>
+        <p class="desc">Welcome — preview the book below. Use the download button to save a copy. If you want payments, or to restrict download, see the paid options below.</p>
+
+        <div id="reader" class="viewer" aria-label="PDF reader">
+          <!-- Browser PDF viewer: the file must be accessible at ebook.pdf -->
+          <iframe src="ebook.pdf#toolbar=0" title="Ebook preview"></iframe>
+        </div>
+
+        <footer>
+          Made with ❤️ • Publish your ebook quickly — update the files in your repo to change content.
+        </footer>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
